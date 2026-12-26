@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="305" viewBox="0 0 1080 305">
+<rect width="1080" height="305" rx="18" fill="#edf3fb"/>
+<g font-family="Arial, sans-serif" fill="#102340">
+<text x="35" y="47" font-size="16" font-weight="bold" letter-spacing="2" fill="#426084">QUESTION</text>
+<text x="35" y="92" font-size="25" font-weight="bold">Can I work from home full time?</text>
+<rect x="32" y="124" width="475" height="150" rx="14" fill="#112747"/>
+<text x="55" y="162" font-size="21" fill="white">Yes, with written approval from both<tspan x="55" dy="31">your team lead and HR. The standard</tspan><tspan x="55" dy="31">limit is three days per week.</tspan><tspan fill="#61efd2" font-weight="bold"> [1]</tspan></text>
+<path d="M507 214h57" stroke="#12836f" stroke-width="3" stroke-dasharray="5 4"/>
+<rect x="564" y="30" width="484" height="244" rx="14" fill="white"/>
+<text x="590" y="69" font-size="17" font-weight="bold" fill="#087364">[1]  NORTHWIND LABS  /  EMPLOYEE HANDBOOK</text>
+<text x="590" y="111" font-size="24" font-weight="bold">§ 2   Remote Work</text>
+<path stroke="#baf7e9" stroke-width="26" d="M587 201h416M587 231h293"/>
+<text x="590" y="149" font-size="20">Employees may work from home up to three<tspan x="590" dy="29">days per week. Fully remote arrangements</tspan><tspan x="590" dy="29">require written approval from both the team</tspan><tspan x="590" dy="29">lead and HR.</tspan></text></g></svg>

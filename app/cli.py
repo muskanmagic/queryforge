@@ -496,7 +496,7 @@ def cmd_users(args) -> None:
         for u in store.list(args.tenant):
             print(f"  {u.id:24} {u.role:7} groups: {', '.join(u.can_read())}")
         return
-    if args.action == "demo":  # the course's example users
+    if args.action == "demo":
         people = [("northwind", "alice", "admin", ["hr"]), ("northwind", "bob", "member", []),
                   ("bramblewood", "carol", "admin", [])]
         for tenant, name, role, groups in people:

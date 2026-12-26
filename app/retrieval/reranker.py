@@ -50,7 +50,7 @@ def best_first(documents: list[Document], scores: list[float], top_n: int) -> li
 
 
 # ---------------------------------------------------------------
-# 1. LLM reranker: OpenAI only (the course default)
+# 1. LLM reranker: OpenAI only
 # ---------------------------------------------------------------
 class LLMReranker:
     """Ask the LLM to rate ALL candidates in one call ("listwise"): one call, not twenty."""
